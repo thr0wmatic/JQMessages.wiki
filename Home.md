@@ -1,6 +1,6 @@
+This wiki gives you information on how to use plugin JQMessages.
 
-<img width="750" height="342" alt="wiki2" src="https://github.com/user-attachments/assets/7bb0692a-1cc0-4a71-8592-f00674bafe1f" />
-
+**Pages:**
 
 * [Home](https://github.com/thr0wmatic/JQMessages/wiki)
 
