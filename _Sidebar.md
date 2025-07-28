@@ -1,4 +1,6 @@
-<img width="256" height="256" alt="wiki" src="https://github.com/user-attachments/assets/eb9c4910-9c46-4f9b-b4c1-b2ab501b7162" />
+
+<img width="640" height="232" alt="wiki2" src="https://github.com/user-attachments/assets/4bc8c013-27a6-4d29-ba5f-500b521e3e0e" />
+
 
 Pages
 
