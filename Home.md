@@ -1,5 +1,6 @@
 
-<img width="256" height="256" alt="wiki2" src="https://github.com/user-attachments/assets/a4b03d43-ac0c-48c6-8d3f-73d8535f0e7e" />
+<img width="451" height="168" alt="wiki2" src="https://github.com/user-attachments/assets/bb552866-6a4e-4aa1-96c5-4a9061a9eaa5" />
+
 
 * [Home](https://github.com/thr0wmatic/JQMessages/wiki)
 
