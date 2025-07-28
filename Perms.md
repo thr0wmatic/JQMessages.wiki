@@ -13,3 +13,5 @@
 * jqmessages.leave.clear - Allows clearing your own leave message.
 * jqmessages.leave.clearother - Allows clearing another player's leave message.
 * jqmessages.leave.toggle - Allows toggling your leave message on or off.
+
+[Past page (Commands)](https://github.com/thr0wmatic/JQMessages/wiki/Commands) / [Next page (Configs)](https://github.com/thr0wmatic/JQMessages/wiki/Configs)
