@@ -15,3 +15,6 @@ aliases: [ /lv ]
 * /jqmessages reload - Reload the plugin configuration and language files.
 
 aliases: [ /qjm ]
+
+[Past page (Installation)](https://github.com/thr0wmatic/JQMessages/wiki/Installation) / [Next page (Perms)](https://github.com/thr0wmatic/JQMessages/wiki/Perms)
+
