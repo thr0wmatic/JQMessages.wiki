@@ -11,22 +11,4 @@ Pages
 
 * [Configs](https://github.com/thr0wmatic/JQMessages/wiki/Configs)
 
-* [Home](https://github.com/thr0wmatic/JQMessages/wiki)
 
-* [Installation](https://github.com/thr0wmatic/JQMessages/wiki/Installation)
-
-* [Commands](https://github.com/thr0wmatic/JQMessages/wiki/Commands)
-
-* [Perms](https://github.com/thr0wmatic/JQMessages/wiki/Perms)
-
-* [Configs](https://github.com/thr0wmatic/JQMessages/wiki/Configs)
-
-* [Home](https://github.com/thr0wmatic/JQMessages/wiki)
-
-* [Installation](https://github.com/thr0wmatic/JQMessages/wiki/Installation)
-
-* [Commands](https://github.com/thr0wmatic/JQMessages/wiki/Commands)
-
-* [Perms](https://github.com/thr0wmatic/JQMessages/wiki/Perms)
-
-* [Configs](https://github.com/thr0wmatic/JQMessages/wiki/Configs)
