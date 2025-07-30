@@ -1,5 +1,9 @@
 This wiki gives you information on how to use plugin JQMessages.
 
+**Info:**
+* Java 17+
+* Minecraft 1.16+
+
 **Pages:**
 
 * [Home](https://github.com/thr0wmatic/JQMessages/wiki)
